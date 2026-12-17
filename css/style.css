@@ -2231,6 +2231,52 @@ h1.page-title.pb-title {
     margin: 10px 0 0;
 }
 
+/* The exposed Title filter renders first and takes id="edit-actions", so the
+   80% rule above lands on its Apply button and Save order gets
+   edit-actions--2. Target both by their own form instead of by id. */
+.lead-story-sort #views-form-lead-story-page-1 .form-actions {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.lead-story-sort #views-exposed-form-lead-story-page-1 {
+    max-width: 80%;
+    margin: 1rem auto 0;
+}
+
+.lead-story-sort #views-exposed-form-lead-story-page-1 > .d-flex {
+    align-items: flex-end;
+    gap: 0.5rem;
+}
+
+.lead-story-sort #views-exposed-form-lead-story-page-1 .form-actions {
+    max-width: none;
+    margin: 0 0 1rem;
+    display: flex;
+    align-items: flex-end;
+}
+
+.lead-story-sort #views-exposed-form-lead-story-page-1 #edit-submit-lead-story {
+    color: white !important;
+    width: auto;
+    height: 40px;
+    padding: 0 1.25rem !important;
+    margin: 0 !important;
+}
+
+/* Reset order clears every saved position: keep it readable, and an outline
+   so it never reads as a second Save order. */
+.lead-story-sort #views-form-lead-story-page-1 #edit-reset-order {
+    background: white !important;
+    color: var(--cua-black, #262626) !important;
+    border: 1px solid var(--cua-black, #262626) !important;
+    margin: 10px 0 0;
+}
+
+.lead-story-sort #draggableviews-table-lead-story-page-1-0 th {
+    color: white;
+}
+
 .lead-story-sort .tabledrag-handle.tabledrag-handle-y {
     margin-right: 10px;
     margin-left: 1px !important;

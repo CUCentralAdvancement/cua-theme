@@ -37,6 +37,16 @@
     sticky ? 'sticky-enabled',
 ] %}
 
+{#
+  Drupal 11.5 only starts drag-and-drop on tables carrying
+  data-drupal-tabledrag. Draggable Views 3.0.0 doesn't add it, so its sort
+  pages (/lead-story/sort, Give Now, FAQs) lost their drag handles.
+#}
+{% set table_id = attributes.id ~ '' %}
+{% if table_id starts with 'draggableviews-table-' %}
+  {% set attributes = attributes.setAttribute('data-drupal-tabledrag', table_id) %}
+{% endif %}
+
  {% if caption_needed %}
      <caption class="mb-5">
          {% if caption %}

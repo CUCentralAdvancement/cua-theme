@@ -30,6 +30,7 @@ global-styling:
     js/bootstrap.bundle.min.js: {}
     js/global.js: {}
   dependencies:
+    - core/drupal
     - core/popperjs
 
 # ── Layout Builder editing UI (authenticated users only) ────────────────
