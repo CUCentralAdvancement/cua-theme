@@ -201,6 +201,12 @@ li {
     line-height: 1.5;
 }
 
+/* Links take the size of the text around them, so a link added in the editor
+   matches its paragraph without a size class of its own. */
+a {
+    font-size: inherit;
+}
+
 body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
