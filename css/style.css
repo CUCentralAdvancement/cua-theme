@@ -2184,6 +2184,19 @@ h1.page-title.pb-title {
     color: var(--cua-white);
 }
 
+/* Body copy is a field too, so the tag/label rule above was turning its links
+   gray, without an underline, and white on hover. Buttons are left alone. */
+.field--name-body a:where(:not(.btn)) {
+    color: var(--cua-link-color);
+    font-weight: var(--font-weight-normal);
+    text-decoration: underline;
+}
+
+.field--name-body a:where(:not(.btn)):is(:hover, :focus) {
+    color: var(--cua-blue-dark);
+    text-decoration: none;
+}
+
 .field--name-field-campus,
 .field--name-field-category {
     margin-right: .25rem !important;
